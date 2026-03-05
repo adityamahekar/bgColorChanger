@@ -23,8 +23,6 @@ A simple React project that allows users to change the **background color of the
 
 ---
 
-## 📸 Screenshots
-
 ### UI Layout
 
 ![bg Color Changer](./img/p1.png)
@@ -34,20 +32,6 @@ A simple React project that allows users to change the **background color of the
 ![bg Color Changer](./img/p2.png)
 
 ---
-
-## ⚙️ Installation
-
-### 1️⃣ Clone the repository
-
-```bash
-git clone https://github.com/your-username/bg-color-changer.git
-```
-
-### 2️⃣ Go to project folder
-
-```bash
-cd bg-color-changer
-```
 
 ### 3️⃣ Install dependencies
 
